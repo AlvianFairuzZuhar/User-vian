@@ -1,0 +1,10 @@
+html>
+  <head>
+    <title>Judul Halaman</title>
+  </head>
+  
+  <body>
+    <h1>Selamat Datang di Halaman Saya</h1>
+    <p>Ini adalah contoh paragraf.</p>
+  </body>
+</html>
